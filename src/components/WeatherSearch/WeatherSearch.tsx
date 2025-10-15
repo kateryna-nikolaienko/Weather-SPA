@@ -50,6 +50,7 @@ export default function WeatherSearch() {
       <div className={styles.search}>
         <form onSubmit={handleSubmit} className={styles.search__form}>
           <input
+            name="city"
             value={city}
             onChange={(e) => setCity(e.target.value)}
             placeholder="Search a place"
