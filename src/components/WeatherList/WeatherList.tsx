@@ -17,7 +17,11 @@ export default function WeatherList() {
 
   // Show a placeholder message when no data is available.
   if (!weatherList || weatherList.length === 0) {
-    return <p data-testid="no-weather-data">No weather data</p>;
+    return (
+      <p className={styles.noWeatherData} data-testid="no-weather-data">
+        No weather data
+      </p>
+    );
   }
 
   return (
